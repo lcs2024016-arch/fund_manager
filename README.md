@@ -51,9 +51,9 @@ initial equity inputs). Locally: `PYTHONPATH=src python -m tools.paper_session
 
 | Strategy | Equity | P&L | P&L % | Days (G/R) | Max DD | Fees |
 |---|---|---|---|---|---|---|
-| `all_in_one` (B) | $100,766.52 | +$766.52 | +0.77% | 44 (19/19) | -0.41% | $82.17 |
+| `all_in_one` (B) | $100,818.95 | +$818.95 | +0.82% | 45 (20/19) | -0.41% | $82.17 |
 | `credit_spread` (C) | $100,000.00 | +$0.00 | +0.00% | 5 (0/0) | +0.00% | $0.00 |
-| `rwa_positional` (A) | $102,017.13 | +$2,017.13 | +2.02% | 43 (22/21) | -27.07% | $160.66 |
+| `rwa_positional` (A) | $102,148.33 | +$2,148.33 | +2.15% | 44 (23/21) | -27.07% | $160.66 |
 
 Full per-strategy **PnL calendar + daily stats** in [paper/REPORT.md](paper/REPORT.md).
 
