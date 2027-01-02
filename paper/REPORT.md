@@ -1,12 +1,12 @@
 # Paper-trading report (B+C+A)
 
-_Paper money for each strategy: simulated fills on real Delta market data; zero orders sent, no API keys used. Generated 2027-01-01 22:50 UTC._
+_Paper money for each strategy: simulated fills on real Delta market data; zero orders sent, no API keys used. Generated 2027-01-02 07:20 UTC._
 
 | Strategy | Equity | P&L | P&L % | Days (G/R) | Max DD | Fees |
 |---|---|---|---|---|---|---|
-| `all_in_one` (B) | $101,220.77 | +$1,220.77 | +1.22% | 71 (34/31) | -0.41% | $82.17 |
+| `all_in_one` (B) | $101,214.75 | +$1,214.75 | +1.21% | 72 (34/32) | -0.41% | $82.17 |
 | `credit_spread` (C) | $100,000.00 | +$0.00 | +0.00% | 5 (0/0) | +0.00% | $0.00 |
-| `rwa_positional` (A) | $98,765.24 | -$1,234.76 | -1.23% | 70 (37/33) | -27.07% | $160.66 |
+| `rwa_positional` (A) | $92,969.98 | -$7,030.02 | -7.03% | 71 (37/34) | -27.07% | $160.66 |
 
 > Strategies trade *separate simulated accounts*; their numbers are independent (per-strategy equity, PnL, fees).
 
@@ -15,10 +15,10 @@ _Paper money for each strategy: simulated fills on real Delta market data; zero 
 
 _Initial equity $100,000.00. Start 2026-10-22._
 
-Equity **$101,220.77** · P&L **+$1,220.77** (+1.22%) · trading days **71** (green 34 / red 31) · max drawdown **-0.41%** · fees $82.17
+Equity **$101,214.75** · P&L **+$1,214.75** (+1.21%) · trading days **72** (green 34 / red 32) · max drawdown **-0.41%** · fees $82.17
 
 - Closed lots: 0
-- Open unrealized PnL: **+$1,273.28**
+- Open unrealized PnL: **+$1,267.27**
 - Open positions: `BTCUSD -62`, `ETHUSD +171`, `PAXGUSD -986`, `XAUTUSD -490`
 _(Option P&L, when applicable, is an approximate Black-Scholes model.)_
 
@@ -54,11 +54,11 @@ _(Option P&L, when applicable, is an approximate Black-Scholes model.)_
 | **21** +$68.96 | **22** +$1.09 | **23** -$61.02 | **24** -$85.56 | **25** -$1.71 | **26** +$12.77 | **27** -$15.97 |
 | **28** +$82.20 | **29** +$68.05 | **30** -$9.93 | **31** -$10.16 |   |   |   |
 
-### January 2027  — month +$68.27
+### January 2027  — month +$62.26
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |---|---|---|---|---|---|---|
-|   |   |   |   | **1** +$68.27 |   |   |
+|   |   |   |   | **1** +$68.27 | **2** -$6.01 |   |
 | · | · | · | · | · |   |   |
 | · | · | · | · | · |   |   |
 | · | · | · | · | · |   |   |
@@ -71,6 +71,7 @@ no session; weekends without data left blank. Future days left blank.)_
 
 | Date | Day PnL | Equity (MTM) | Cash | Unrealized | Trades | Fees | Sessions | Open positions |
 |---|---|---|---|---|---|---|---|---|
+| 2027-01-02 | -$6.01 | $101,214.75 | $99,947.49 | +$1,267.27 | 0 | $0.00 | 1 | BTCUSD-62, ETHUSD+171, PAXGUSD-986, XAUTUSD-490 |
 | 2027-01-01 | +$68.27 | $101,220.77 | $99,947.49 | +$1,273.28 | 0 | $0.00 | 3 | BTCUSD-62, ETHUSD+171, PAXGUSD-986, XAUTUSD-490 |
 | 2026-12-31 | -$10.16 | $101,152.50 | $99,947.49 | +$1,205.01 | 0 | $0.00 | 2 | BTCUSD-62, ETHUSD+171, PAXGUSD-986, XAUTUSD-490 |
 | 2026-12-30 | -$9.93 | $101,162.66 | $99,947.49 | +$1,215.17 | 0 | $0.00 | 3 | BTCUSD-62, ETHUSD+171, PAXGUSD-986, XAUTUSD-490 |
@@ -100,7 +101,6 @@ no session; weekends without data left blank. Future days left blank.)_
 | 2026-12-06 | -$31.55 | $100,734.97 | $99,947.49 | +$787.48 | 0 | $0.00 | 3 | BTCUSD-62, ETHUSD+171, PAXGUSD-986, XAUTUSD-490 |
 | 2026-12-05 | -$61.63 | $100,766.52 | $99,947.49 | +$819.03 | 0 | $0.00 | 2 | BTCUSD-62, ETHUSD+171, PAXGUSD-986, XAUTUSD-490 |
 | 2026-12-04 | +$316.17 | $100,828.15 | $99,947.49 | +$880.66 | 0 | $0.00 | 3 | BTCUSD-62, ETHUSD+171, PAXGUSD-986, XAUTUSD-490 |
-| 2026-12-02 | -$57.54 | $100,511.98 | $99,947.49 | +$564.49 | 0 | $0.00 | 1 | BTCUSD-62, ETHUSD+171, PAXGUSD-986, XAUTUSD-490 |
 
 _(Day PnL: closing equity vs previous recorded day close; MTM includes
  unrealized PnL of open positions. Trades = fills journaled that day.)_
@@ -185,10 +185,10 @@ _No fills journaled yet._
 
 _Initial equity $100,000.00. Start 2026-10-22._
 
-Equity **$98,765.24** · P&L **-$1,234.76** (-1.23%) · trading days **70** (green 37 / red 33) · max drawdown **-27.07%** · fees $160.66
+Equity **$92,969.98** · P&L **-$7,030.02** (-7.03%) · trading days **71** (green 37 / red 34) · max drawdown **-27.07%** · fees $160.66
 
 - Closed lots: 0
-- Open unrealized PnL: **-$1,074.10**
+- Open unrealized PnL: **-$6,869.37**
 - Open positions: `PAXGUSD -55724`, `SLVONUSD +41256`, `USOONUSD -10621`, `XAUTUSD -13609`
 _(Option P&L, when applicable, is an approximate Black-Scholes model.)_
 
@@ -224,11 +224,11 @@ _(Option P&L, when applicable, is an approximate Black-Scholes model.)_
 | **21** -$1,765.93 | **22** -$7,314.23 | **23** +$5,650.01 | **24** +$2,690.71 | **25** -$463.56 | **26** +$641.10 | **27** -$184.21 |
 | **28** +$2,226.84 | **29** +$1,860.74 | **30** +$951.98 | **31** -$1,221.78 |   |   |   |
 
-### January 2027  — month -$5,690.78
+### January 2027  — month -$11,486.05
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |---|---|---|---|---|---|---|
-|   |   |   |   | **1** -$5,690.78 |   |   |
+|   |   |   |   | **1** -$5,690.78 | **2** -$5,795.26 |   |
 | · | · | · | · | · |   |   |
 | · | · | · | · | · |   |   |
 | · | · | · | · | · |   |   |
@@ -241,6 +241,7 @@ no session; weekends without data left blank. Future days left blank.)_
 
 | Date | Day PnL | Equity (MTM) | Cash | Unrealized | Trades | Fees | Sessions | Open positions |
 |---|---|---|---|---|---|---|---|---|
+| 2027-01-02 | -$5,795.26 | $92,969.98 | $99,839.34 | -$6,869.37 | 0 | $0.00 | 1 | PAXGUSD-55724, SLVONUSD+41256, USOONUSD-10621, XAUTUSD-13609 |
 | 2027-01-01 | -$5,690.78 | $98,765.24 | $99,839.34 | -$1,074.10 | 0 | $0.00 | 3 | PAXGUSD-55724, SLVONUSD+41256, USOONUSD-10621, XAUTUSD-13609 |
 | 2026-12-31 | -$1,221.78 | $104,456.02 | $99,839.34 | +$4,616.68 | 0 | $0.00 | 2 | PAXGUSD-55724, SLVONUSD+41256, USOONUSD-10621, XAUTUSD-13609 |
 | 2026-12-30 | +$951.98 | $105,677.80 | $99,839.34 | +$5,838.46 | 0 | $0.00 | 3 | PAXGUSD-55724, SLVONUSD+41256, USOONUSD-10621, XAUTUSD-13609 |
@@ -270,7 +271,6 @@ no session; weekends without data left blank. Future days left blank.)_
 | 2026-12-06 | +$1,248.77 | $103,265.90 | $99,839.34 | +$3,426.55 | 0 | $0.00 | 3 | PAXGUSD-55724, SLVONUSD+41256, USOONUSD-10621, XAUTUSD-13609 |
 | 2026-12-05 | -$512.69 | $102,017.13 | $99,839.34 | +$2,177.79 | 0 | $0.00 | 2 | PAXGUSD-55724, SLVONUSD+41256, USOONUSD-10621, XAUTUSD-13609 |
 | 2026-12-04 | +$5,143.15 | $102,529.82 | $99,839.34 | +$2,690.47 | 0 | $0.00 | 3 | PAXGUSD-55724, SLVONUSD+41256, USOONUSD-10621, XAUTUSD-13609 |
-| 2026-12-02 | +$261.73 | $97,386.67 | $99,839.34 | -$2,452.68 | 0 | $0.00 | 1 | PAXGUSD-55724, SLVONUSD+41256, USOONUSD-10621, XAUTUSD-13609 |
 
 _(Day PnL: closing equity vs previous recorded day close; MTM includes
  unrealized PnL of open positions. Trades = fills journaled that day.)_
